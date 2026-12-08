@@ -1,0 +1,30 @@
+# Windows / WSL metadata
+*:Zone.Identifier
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# macOS metadata
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Editores e IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Arquivos temporários e backups de CAD/3D
+*.bak
+*.tmp
+*.temp
+*.blend1
+*.blend2
+*.fcstd1
+
+# Arquivos de fatiamento (G-code específico de impressora)
+*.gcode
+*.gco
+*.g
